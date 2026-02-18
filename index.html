@@ -1,157 +1,935 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>91 Club Premium Clone</title>
-    <style>
-        :root {
-            --primary-red: #d92d2d;
-            --gold: #ffdf00;
-            --dark-bg: #1a1a1a;
-        }
-        * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Poppins', sans-serif; }
-        body { background: #f0f2f5; color: #333; overflow-x: hidden; }
+  <meta charset="utf-8">
+  <title>Tiranga Game Login</title>
+  <meta name="description" content="Tiranga Login to the official Tiranga Game. Secure sign-in for Colour Prediction, Aviator, Lottery & more. Fast UPI withdrawals, 24/7 support.">
+  <meta name="keywords" content="Tiranga Login, Tiranga Game Login, Tiranga sign in, tiranga.uk.com login, Colour Prediction login, Aviator login">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="index, follow">
+    <!-- Favicon -->
+        <link rel="icon" href="/favicon.ico" type="image/x-icon">
+    <link rel="shortcut icon" href="/favicon.ico" type="image/x-icon">
 
-        /* --- LOGIN PAGE STYLE --- */
-        #login-screen {
-            background: linear-gradient(180deg, var(--primary-red) 0%, #800000 100%);
-            height: 100vh; display: flex; flex-direction: column; align-items: center; justify-content: center;
-        }
-        .login-card {
-            background: white; width: 90%; max-width: 350px; padding: 25px;
-            border-radius: 20px; box-shadow: 0 10px 25px rgba(0,0,0,0.3); text-align: center;
-        }
-        .login-card h2 { margin-bottom: 20px; color: var(--primary-red); }
-        input { width: 100%; padding: 12px; margin: 10px 0; border: 1px solid #ddd; border-radius: 8px; outline: none; }
-        .btn-login { background: var(--primary-red); color: white; border: none; width: 100%; padding: 12px; border-radius: 8px; font-weight: bold; cursor: pointer; }
 
-        /* --- DASHBOARD STYLE --- */
-        .header-main {
-            background: linear-gradient(90deg, #ff4d4d, #b30000);
-            padding: 40px 20px; border-bottom-left-radius: 30px; border-bottom-right-radius: 30px;
-            color: white; position: relative;
-        }
-        .user-info { display: flex; align-items: center; gap: 10px; margin-bottom: 15px; }
-        .balance-container {
-            background: rgba(255, 255, 255, 0.15); backdrop-filter: blur(5px);
-            padding: 20px; border-radius: 15px; border: 1px solid rgba(255,255,255,0.2);
-        }
-        .action-row { display: flex; justify-content: space-around; margin-top: -25px; }
-        .act-card {
-            background: white; padding: 10px 25px; border-radius: 15px;
-            box-shadow: 0 5px 15px rgba(0,0,0,0.1); font-weight: bold; color: var(--primary-red);
-        }
+ <!-- Performance Hints: preconnect + preload -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preload" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" as="style" onload="this.onload=null;this.rel='stylesheet'">
+  <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap"></noscript>
 
-        /* Banner Pattern */
-        .banner-slider {
-            width: 90%; margin: 20px auto; height: 120px;
-            background: linear-gradient(45deg, #ff9a9e 0%, #fad0c4 99%, #fad0c4 100%);
-            border-radius: 15px; display: flex; align-items: center; justify-content: center;
-            font-weight: bold; color: white; font-size: 20px;
-        }
+  <link rel="canonical" href="https://tiranga.uk.com/">
+    <link rel="preload" href="css/styles.css?v=1754980567" as="style">
+  <link rel="stylesheet" href="css/styles.css?v=1754980567">
 
-        /* Game Icons Container */
-        .game-section { padding: 15px; display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; }
-        .game-box {
-            background: white; border-radius: 12px; padding: 15px 5px; text-align: center;
-            box-shadow: 0 2px 5px rgba(0,0,0,0.05); cursor: pointer; transition: 0.3s;
-        }
-        .game-box:active { transform: scale(0.9); }
-        .icon-circle {
-            width: 50px; height: 50px; margin: 0 auto 8px; border-radius: 50%;
-            display: flex; align-items: center; justify-content: center; font-size: 24px;
-        }
+  <!-- Open Graph / Twitter -->
+  <meta property="og:title" content="Tiranga Login – Official Tiranga Game Sign In">
+  <meta property="og:description" content="Tiranga Login to the official Tiranga Game. Secure sign-in for Colour Prediction, Aviator, Lottery & more. Fast UPI withdrawals, 24/7 support.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://tiranga.uk.com/">
+  <meta property="og:image" content="https://tiranga.uk.com/uploads/images/tiranga-app.webp">
+  <meta property="og:site_name" content="Tiranga Game">
+  <meta property="og:locale" content="en_IN">
+  <meta name="twitter:card" content="summary_large_image">
+    <script src="https://analytics.ahrefs.com/analytics.js" data-key="Or/VFyJfW0bDw1Mefb8/zw" async></script>
+  <!-- Breadcrumb schema -->
+  <script type="application/ld+json">
+  {
+    "@context":"https://schema.org",
+    "@type":"BreadcrumbList",
+    "itemListElement":[
+      {"@type":"ListItem","position":1,"name":"Home","item":"https://tiranga.uk.com"},
+      {"@type":"ListItem","position":2,"name":"Tiranga Game","item":"https://tiranga.uk.com/"}
+    ]
+  }
+  </script>
 
-        /* Bottom Nav */
-        .footer-nav {
-            position: fixed; bottom: 0; width: 100%; background: white;
-            display: flex; justify-content: space-around; padding: 10px 0;
-            box-shadow: 0 -2px 10px rgba(0,0,0,0.1);
-        }
-        .nav-tab { text-align: center; font-size: 11px; color: #777; }
-        .active-tab { color: var(--primary-red); font-weight: bold; }
+  <!-- SoftwareApplication schema -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "Tiranga Game",
+    "operatingSystem": "ANDROID",
+    "applicationCategory": "GameApplication",
+    "downloadUrl": "https://apk.tirangaclubwin.app/ar051/AR051_Tiranga_fcm_2.2_2025.03.31.apk",
+    "offers": {
+      "@type": "Offer",
+      "price": "0",
+      "priceCurrency": "INR"
+    },
+    "aggregateRating": {
+      "@type": "AggregateRating",
+      "ratingValue": "5.0",
+      "reviewCount": "3"
+    }
+  }
+  </script>
 
-        .hidden { display: none; }
-    </style>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-N98N94ECG0"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-N98N94ECG0');
+</script>
 </head>
 <body>
 
-    <div id="screen-login">
-        <div id="login-screen">
-            <h1 style="color: white; margin-bottom: 20px;">91 CLUB</h1>
-            <div class="login-card">
-                <h2>Login</h2>
-                <input type="text" placeholder="Phone Number">
-                <input type="password" placeholder="Password">
-                <button class="btn-login" onclick="showScreen('screen-dash')">LOG IN</button>
-                <p style="margin-top: 15px; font-size: 13px;">Don't have an account? <span style="color: var(--primary-red);">Register</span></p>
-            </div>
-        </div>
+<header>
+  <nav class="main-navigation desktop-nav">
+    <div class="site-logo" style="margin-right:1rem;">
+      <a href="https://tiranga.uk.com/" rel="home">
+        <img src="https://tiranga.uk.com/uploads/images/logo.webp" alt="Tiranga Game" style="height:40px;width:auto;"/>
+      </a>
     </div>
-
-    <div id="screen-dash" class="hidden">
-        <div class="header-main">
-            <div class="user-info">
-                <div style="width:40px; height:40px; background:white; border-radius:50%;"></div>
-                <span>Member_7782</span>
-            </div>
-            <div class="balance-container">
-                <small>Wallet Balance</small>
-                <h1 style="color: var(--gold);">₹ 5,000.00</h1>
-            </div>
-        </div>
-
-        <div class="action-row">
-            <div class="act-card">Deposit</div>
-            <div class="act-card">Withdraw</div>
-        </div>
-
-        <div class="banner-slider">BIG WIN ANNOUNCEMENT</div>
-
-        <div style="padding: 10px 15px; font-weight: bold;">Lottery Games</div>
-        <div class="game-section">
-            <div class="game-box">
-                <div class="icon-circle" style="background: #ff9800; color: white;">🚀</div>
-                <span>Win Go</span>
-            </div>
-            <div class="game-box">
-                <div class="icon-circle" style="background: #2196f3; color: white;">💎</div>
-                <span>TRX Hash</span>
-            </div>
-            <div class="game-box">
-                <div class="icon-circle" style="background: #e91e63; color: white;">🎰</div>
-                <span>5D Lotre</span>
-            </div>
-            <div class="game-box">
-                <div class="icon-circle" style="background: #9c27b0; color: white;">🎯</div>
-                <span>Bingo</span>
-            </div>
-            <div class="game-box">
-                <div class="icon-circle" style="background: #4caf50; color: white;">🃏</div>
-                <span>Casino</span>
-            </div>
-            <div class="game-box">
-                <div class="icon-circle" style="background: #f44336; color: white;">⚽</div>
-                <span>Sports</span>
-            </div>
-        </div>
-
-        <div class="footer-nav">
-            <div class="nav-tab active-tab"><div>🏠</div>Home</div>
-            <div class="nav-tab"><div>🎁</div>Activity</div>
-            <div class="nav-tab"><div>👑</div>Promotion</div>
-            <div class="nav-tab"><div>👛</div>Wallet</div>
-            <div class="nav-tab"><div>👤</div>Account</div>
-        </div>
+    <ul class="main-nav-ul">
+      <li><a href="https://tiranga.uk.com/">Home</a></li>
+      <li class="menu-item-has-children">
+        <a href="#">How To</a>
+        <ul class="sub-menu">
+          <li><a href="https://tiranga.uk.com/game-login">Login</a></li>
+          <li><a href="https://tiranga.uk.com/game-download">Download</a></li>
+          <li><a href="https://tiranga.uk.com/game-register">Register</a></li>
+          <li><a href="https://tiranga.uk.com/game-gift-code">Claim Gift Code</a></li>
+          <li><a href="https://tiranga.uk.com/game-customer-care">Customer Care</a></li>
+          <li><a href="https://tiranga.uk.com/game-aviator">Play Aviator</a></li>
+          <li><a href="https://tiranga.uk.com/game-hack">Hack</a></li>
+          <li><a href="https://tiranga.uk.com/game-invite-code">Invite Code</a></li>
+          <li><a href="https://tiranga.uk.com/lottery-game">Lottery Game</a></li>
+          <li><a href="https://tiranga.uk.com/game-colour-prediction">Color Prediction</a></li>
+          <li><a href="https://tiranga.uk.com/game-teacher">Teacher</a></li>
+        </ul>
+      </li>
+      <li><a href="https://tiranga.uk.com/blogs">Blog</a></li>
+      <li class="menu-item-has-children">
+        <a href="#">More</a>
+        <ul class="sub-menu">
+          <li><a href="https://tiranga.uk.com/about-us">About Us</a></li>
+          <li><a href="https://tiranga.uk.com/contact-us">Contact Us</a></li>
+          <li><a href="https://tiranga.uk.com/disclaimer">Disclaimer</a></li>
+          <li><a href="https://tiranga.uk.com/terms-and-conditions">Terms &amp; Conditions</a></li>
+          <li><a href="https://tiranga.uk.com/responsible-gaming">Responsible Gaming</a></li>
+          <li><a href="https://tiranga.uk.com/privacy-policy">Privacy Policy</a></li>
+        </ul>
+      </li>
+    </ul>
+    <div class="nav-links cta">
+      <a class="nav-btn download" href="https://pork.li/registertiranga">Register</a>
+      <a class="nav-btn login" href="https://pork.li/tirangalogin">Login</a>
     </div>
+    <button class="menu-toggle" aria-controls="mobile-nav-menu" aria-expanded="false">☰</button>
+  </nav>
 
-    <script>
-        function showScreen(screenId) {
-            document.getElementById('screen-login').classList.add('hidden');
-            document.getElementById('screen-dash').classList.add('hidden');
-            document.getElementById(screenId).classList.remove('hidden');
+  <!-- Mobile Buttons -->
+  <div class="mobile-buttons">
+    <a class="btn" href="https://pork.li/tirangalogin">Login</a>
+    <a class="btn" href="https://pork.li/registertiranga">Register</a>
+  </div>
+
+  <!-- Mobile Nav -->
+  <nav class="mobile-nav" id="mobile-nav-menu">
+    <ul>
+      <li><a href="https://tiranga.uk.com/">Home</a></li>
+      <li class="menu-item-has-children">
+        <a href="#">How To</a>
+        <ul class="sub-menu">
+          <li><a href="https://tiranga.uk.com/game-login">Login</a></li>
+          <li><a href="https://tiranga.uk.com/game-download">Download</a></li>
+          <li><a href="https://tiranga.uk.com/game-register">Register</a></li>
+          <li><a href="https://tiranga.uk.com/game-gift-code">Claim Gift Code</a></li>
+          <li><a href="https://tiranga.uk.com/game-customer-care">Customer Care</a></li>
+          <li><a href="https://tiranga.uk.com/game-aviator">Play Aviator</a></li>
+          <li><a href="https://tiranga.uk.com/game-hack">Hack</a></li>
+          <li><a href="https://tiranga.uk.com/game-invite-code">Invite Code</a></li>
+          <li><a href="https://tiranga.uk.com/lottery-game">Lottery Game</a></li>
+          <li><a href="https://tiranga.uk.com/game-colour-prediction">Color Prediction</a></li>
+          <li><a href="https://tiranga.uk.com/game-teacher">Teacher</a></li>
+        </ul>
+      </li>
+      <li><a href="https://tiranga.uk.com/blogs">Blog</a></li>
+      <li class="menu-item-has-children">
+        <a href="#">More</a>
+        <ul class="sub-menu">
+          <li><a href="https://tiranga.uk.com/about-us">About Us</a></li>
+          <li><a href="https://tiranga.uk.com/contact-us">Contact Us</a></li>
+          <li><a href="https://tiranga.uk.com/disclaimer">Disclaimer</a></li>
+          <li><a href="https://tiranga.uk.com/terms-and-conditions">Terms &amp; Conditions</a></li>
+          <li><a href="https://tiranga.uk.com/responsible-gaming">Responsible Gaming</a></li>
+          <li><a href="https://tiranga.uk.com/privacy-policy">Privacy Policy</a></li>
+        </ul>
+      </li>
+    </ul>
+  </nav>
+</header> 
+
+<!-- Anti-Copy Protection Script -->
+<script>
+(function() {
+    'use strict';
+    
+    // Disable right-click context menu
+    document.addEventListener('contextmenu', function(e) {
+        e.preventDefault();
+        return false;
+    });
+    
+    // Disable F12, Ctrl+Shift+I, Ctrl+Shift+J, Ctrl+U
+    document.addEventListener('keydown', function(e) {
+        // F12
+        if (e.keyCode === 123) {
+            e.preventDefault();
+            return false;
         }
-    </script>
+        
+        // Ctrl+Shift+I
+        if (e.ctrlKey && e.shiftKey && e.keyCode === 73) {
+            e.preventDefault();
+            return false;
+        }
+        
+        // Ctrl+Shift+J
+        if (e.ctrlKey && e.shiftKey && e.keyCode === 74) {
+            e.preventDefault();
+            return false;
+        }
+        
+        // Ctrl+U
+        if (e.ctrlKey && e.keyCode === 85) {
+            e.preventDefault();
+            return false;
+        }
+        
+        // Ctrl+Shift+C
+        if (e.ctrlKey && e.shiftKey && e.keyCode === 67) {
+            e.preventDefault();
+            return false;
+        }
+        
+        // Ctrl+A (Select All)
+        if (e.ctrlKey && e.keyCode === 65) {
+            e.preventDefault();
+            return false;
+        }
+        
+        // Ctrl+S (Save)
+        if (e.ctrlKey && e.keyCode === 83) {
+            e.preventDefault();
+            return false;
+        }
+        
+        // Ctrl+P (Print)
+        if (e.ctrlKey && e.keyCode === 80) {
+            e.preventDefault();
+            return false;
+        }
+    });
+    
+    // Disable text selection
+    document.addEventListener('selectstart', function(e) {
+        e.preventDefault();
+        return false;
+    });
+    
+    // Disable drag
+    document.addEventListener('dragstart', function(e) {
+        e.preventDefault();
+        return false;
+    });
+    
+    // Disable image saving
+    var images = document.getElementsByTagName('img');
+    for (var i = 0; i < images.length; i++) {
+        images[i].addEventListener('dragstart', function(e) {
+            e.preventDefault();
+            return false;
+        });
+    }
+    
+    // Console warning
+    console.clear();
+    console.log('%cSTOP!', 'color: red; font-size: 50px; font-weight: bold;');
+    console.log('%cThis is a browser feature intended for developers. If someone told you to copy-paste something here, it\'s a scam.', 'color: red; font-size: 16px;');
+    
+    // Developer tools detection (Disabled - was causing false positives on mobile)
+    /*
+    var devtools = {open: false, orientation: null};
+    var threshold = 160;
+    
+    setInterval(function() {
+        if (window.outerHeight - window.innerHeight > threshold || 
+            window.outerWidth - window.innerWidth > threshold) {
+            if (!devtools.open) {
+                devtools.open = true;
+                console.clear();
+                document.body.innerHTML = '<div style="text-align:center; margin-top:50px; font-family:Arial;"><h1>Developer Tools Detected</h1><p>Please close developer tools to continue.</p></div>';
+            }
+        } else {
+            devtools.open = false;
+        }
+    }, 500);
+    */
+    
+    // Disable Ctrl+Shift+K in Firefox
+    if (navigator.userAgent.indexOf('Firefox') !== -1) {
+        document.addEventListener('keydown', function(e) {
+            if (e.ctrlKey && e.shiftKey && e.keyCode === 75) {
+                e.preventDefault();
+                return false;
+            }
+        });
+    }
+    
+    // Clear console periodically
+    setInterval(function() {
+        console.clear();
+    }, 1000);
+    
+})();
+</script>
+
+<style>
+/* Disable text selection */
+* {
+    -webkit-user-select: none;
+    -moz-user-select: none;
+    -ms-user-select: none;
+    user-select: none;
+    -webkit-touch-callout: none;
+    -webkit-tap-highlight-color: transparent;
+}
+
+/* Allow selection for input fields */
+input, textarea, select {
+    -webkit-user-select: text;
+    -moz-user-select: text;
+    -ms-user-select: text;
+    user-select: text;
+}
+
+/* Disable image dragging */
+img {
+    -webkit-user-drag: none;
+    -khtml-user-drag: none;
+    -moz-user-drag: none;
+    -o-user-drag: none;
+    user-drag: none;
+    pointer-events: none;
+}
+
+/* Re-enable pointer events for clickable images/links */
+a img, button img {
+    pointer-events: auto;
+}
+</style> 
+
+
+<!-- Hero Section -->
+<section class="hero">
+  <h1>Tiranga Game Login</h1>
+  <p>Tiranga Login to play Colour Prediction, Aviator and more. Secure sign-in, fast payouts, and 24/7 support on the official Tiranga Game.</p>
+  <div class="cta-buttons">
+    <a class="btn btn-register" href="https://tiranga.uk.com/register" rel="nofollow" target="_blank">Register Now</a>
+    <a class="btn btn-download" href="https://apk.tirangaclubwin.app/ar051/AR051_Tiranga_fcm_2.2_2025.03.31.apk" rel="nofollow" target="_blank">Download App</a>
+    <a class="btn btn-login" href="/game-login">Login Guide</a>
+  </div>
+</section>
+
+<section class="container text-center my-4">
+  <img src="./uploads/images/tiranga-app.webp" alt="Tiranga Colour Prediction" loading="lazy" style="max-width:80%;height:auto;margin:0 auto;display:block;" />
+</section>
+
+<!-- Introduction -->
+<section class="container" id="introduction">
+  <p>Welcome to <a href="https://tiranga.uk.com">Tiranga Game</a>. Use Tiranga Login to access your account and start playing Win Go, Aviator, Rummy, <a href="https://tiranga.uk.com/game-colour-prediction">Colour Trading</a> and more. Download the app, play for fun, and cash out today.</p>
+  <p>If you’re looking for legit money-making gaming apps, you’ve probably seen the Tiranga Games app pop up.</p>
+  <p>It’s trending, offering users a simple, fun way to earn while they play.</p>
+  <p>This article shows you how to download the Tiranga color trading games app and gives you all the info to get started. Let’s explore and start making money while you play.</p>
+  <p>In Tiranga, you can explore lottery games and color prediction challenges, or you can just invite a friend and earn through our referral program.</p>
+</section>
+
+<!-- Table of Contents -->
+<section class="container toc">
+  <details>
+    <summary>Contents</summary>
+    <ol>
+      <li><a href="#introduction">Introduction</a></li>
+
+      <li><a href="#what-is-tiranga">What Are Tiranga Games?</a></li>
+
+      <li>
+        <a href="#features">Features Of Tiranga Club</a>
+        <ol>
+          <li><a href="#variety-of-games">Wide Range of Games</a></li>
+          <li><a href="#user-friendly-interface">Easy-to-Use Interface</a></li>
+          <li><a href="#referral-program">Referral Earnings</a></li>
+          <li><a href="#cash-prizes">Cash Prizes</a></li>
+          <li><a href="#secure">Totally Secure</a></li>
+          <li><a href="#bug-free">Smooth and Bug-Free</a></li>
+        </ol>
+      </li>
+
+      <li>
+        <a href="#download-app">Download Tiranga Games App (Tiranga Lottery)</a>
+        <ol>
+          <li><a href="#install">Steps to Install Tiranga Games App</a></li>
+        </ol>
+      </li>
+
+      <li><a href="#register">How to Register at Tiranga Games</a></li>
+
+      <li><a href="#login">How to Log in to Tiranga Games</a></li>
+
+      <li>
+        <a href="#games-list">Types of Games at Tiranga</a>
+        <ol>
+          <li><a href="#lottery-game-wingo">Lottery Game (WinGo)</a></li>
+          <li><a href="#slots-game">Slot Machines</a></li>
+          <li><a href="#casino-games">Casino Tables</a></li>
+          <li><a href="#fantasy-sports">Fantasy Sports</a></li>
+        </ol>
+      </li>
+
+      <li><a href="#how-to-play">How to Play on Tiranga App</a></li>
+
+      <li>
+        <a href="#responsible-gaming">Play Responsibly at Tiranga</a>
+        <ol>
+          <li><a href="#promise">Our Promise to Responsible Gaming</a></li>
+          <li><a href="#deposit-money">How to Add Money to Tiranga Club</a></li>
+          <li><a href="#refer-earn">Earn by Referring Friends to Tiranga Lottery</a></li>
+        </ol>
+      </li>
+
+      <li><a href="#support">Tiranga Games Support – Help Center</a></li>
+
+      <li>
+        <a href="#faq">Frequently Asked Questions</a>
+        <ol>
+          <li><a href="#faq-legal">Is Tiranga Games App Legal?</a></li>
+          <li><a href="#faq-min-withdrawal">What’s the Minimum Withdrawal on Tiranga App?</a></li>
+          <li><a href="#faq-play-without-deposit">Can I Play Without a Deposit?</a></li>
+          <li><a href="#faq-trick-to-win">Is There a Trick to Winning?</a></li>
+          <li><a href="#faq-same-platform">Are Tiranga Game and Tiranga Club the Same?</a></li>
+        </ol>
+      </li>
+
+      <li><a href="#conclusion">Conclusion</a></li>
+    </ol>
+  </details>
+</section>
+
+<section class="container" id="what-is-tiranga">
+  <h2>What Are Tiranga Games?</h2>
+  <p>Tiranga Games is a popular Indian gaming platform that allows users to play skill-based games and earn real cash rewards. It is part of a broader gaming ecosystem that includes <a href="https://daman.uk.com/" target="_blank" rel="noopener">Daman Game</a>, a well-known color prediction platform, along with other community-driven gaming experiences.</p>
+  <p>The app and website both pop with bright colors and simple buttons that make it easy to get around and feel good while you play.</p>
+  <p>You can choose from two main game types: lottery games and color prediction games. Within these, there are many options, so you can pick the ones you like and try for a win.</p>
+  <p>Remember, you will need to put in a small amount of money to get started. Your winnings will depend on both luck and how well you play.</p>
+  <p>Beyond the main games, the Tiranga Games App offers a referral program. If you get your friends and family to download it, you will earn money for each new sign-up. Referral cash can be used to enter games, so you can try to win without using your own money.</p>
+</section>
+
+<!-- Features Of Tiranga Club -->
+<section class="container" id="features">
+  <h2>Features Of Tiranga Club</h2>
+
+  <div class="features-grid">
+    <div class="feature-card" id="variety-of-games">
+      <img src="./uploads/images/game.webp" alt="Gaming" loading="lazy">
+      <h3>Wide Range of Games</h3>
+      <p>Tiranga Games has lots of game choices: lottery, color prediction, and more, each with different levels and stakes. This big selection helps you find games that feel right for you, plus it means you can practice on low stakes before putting in bigger bets.</p>
+    </div>
+
+    <div class="feature-card" id="user-friendly-interface">
+      <img src="./uploads/images/interface.webp" alt="Interface" loading="lazy">
+      <h3>Easy-to-Use Interface</h3>
+      <p>The Tiranga Games App keeps everything simple for all ages. Bright colors, clear buttons, and large text guide you around—no hidden menus or tiny fonts, just fast fun.</p>
+    </div>
+
+    <div class="feature-card" id="referral-program">
+      <img src="./uploads/images/referral.webp" alt="Referral" loading="lazy">
+      <h3>Referral Earnings</h3>
+      <p>With Tiranga’s referral program, share your link with friends. When they sign up, you earn bonus credits—no upfront spending needed. It’s like earning pocket money for every invite.</p>
+    </div>
+
+    <div class="feature-card" id="cash-prizes">
+      <img src="./uploads/images/earn.webp" alt="Money gaming" loading="lazy">
+      <h3>Cash Prizes</h3>
+      <p>Tiranga Games focuses on giving you the cash you win, with clear rules and a fast cash-out button. No hidden fees—just fair play and real prizes.</p>
+    </div>
+
+    <div class="feature-card" id="secure">
+      <img src="./uploads/images/security.webp" alt="Secure" loading="lazy">
+      <h3>Totally Secure</h3>
+      <p>Your personal and financial data is protected with bank-grade encryption. Deposit and withdraw via multiple methods—UPI, bank transfer, Paytm—with ease and confidence.</p>
+    </div>
+
+    <div class="feature-card" id="bug-free">
+      <img src="./uploads/images/bugs.webp" alt="Bug Free" loading="lazy">
+      <h3>Smooth and Bug-Free</h3>
+      <p>Tiranga Games runs without bugs or viruses, keeping your device safe. Regular updates ensure lag-free gameplay, so you can focus on winning.</p>
+    </div>
+  </div>
+</section>
+
+<!-- Download Tiranga Games App -->
+<section class="container" id="download-app">
+  <h2>Download Tiranga Games App (Tiranga Lottery)</h2>
+  <img src="./uploads/images/tiranga-logo.webp" alt="Tiranga" loading="lazy" style="max-width:80%;height:auto;margin:0 auto;display:block;" />
+
+  <table class="info-table">
+    <tr><th>App Name</th><td>Tiranga Games</td></tr>
+    <tr><th>Size</th><td>6.2 MB</td></tr>
+    <tr><th>Version</th><td>1.1.0 (Latest)</td></tr>
+    <tr><th>Games</th><td>Win Go, Aviator, Rummy, Many More</td></tr>
+    <tr><th>Official Website</th><td><a href="https://tiranga.uk.com/">Tiranga Official</a></td></tr>
+  </table>
+
+  <br>
+  <a class="btn btn-download" href="https://apk.tirangaclubwin.app/ar051/AR051_Tiranga_fcm_2.2_2025.03.31.apk" rel="nofollow" target="_blank">Download App</a>
+
+  <br><br>
+  <h3 id="install">Steps to Install Tiranga Games App</h3>
+  <ol>
+    <li>Open your device settings.</li>
+    <li>Tap “Security” or “Privacy”.</li>
+    <li>Find and enable “Unknown Sources”.</li>
+    <li>Return to the downloaded APK and tap it.</li>
+    <li>When prompted, tap “Install”.</li>
+    <li>Wait a few seconds for installation.</li>
+  </ol>
+  <p>Great job! You’ve installed the Tiranga Games App. Tap Open to start playing, or Done to exit.</p>
+</section>
+
+<section class="container flex-row" id="register">
+  <div class="col-img">
+    <img src="uploads/images/register-tiranga.webp" alt="Tiranga Games Registration" width="1560" height="3000" loading="lazy" decoding="async" style="max-width:100%;height:auto;display:block;">
+  </div>
+  <div class="col-text">
+    <h2>How to Register at Tiranga Games</h2>
+    <ol>
+      <li>
+        <strong>Open the Registration Page</strong><br>
+        Navigate to <a href="https://tiranga.uk.com/register" target="_blank" rel="nofollow">tiranga.uk.com/register</a> or click “Register” in the header.
+      </li>
+      <li>
+        <strong>Provide Your Details</strong>
+        <ul>
+          <li><em>Mobile Number</em> (India format: <code>+91XXXXXXXXXX</code>, e.g. +91 9876543210) or <em>Email Address</em></li>
+          <li><em>Password</em> (minimum 8 characters, must include letters &amp; numbers)</li>
+          <li><em>Invite Code</em>: <strong>84184522</strong> (enter this exact code to receive bonus credits)</li>
+        </ul>
+      </li>
+      <li>
+        <strong>Accept Terms</strong><br>
+        Check the box confirming you agree to our <a href="/terms-and-conditions" rel="nofollow">Terms &amp; Conditions</a> and <a href="/privacy-policy" rel="nofollow">Privacy Policy</a>.
+      </li>
+      <li>
+        <strong>Complete Profile Setup</strong><br>
+        After logging in, go to <em>Account &gt; Settings</em> to verify your identity and enable Two-Factor Authentication (2FA) for extra security.
+      </li>
+    </ol>
+    <a class="btn btn-register" href="https://tiranga.uk.com/register" rel="nofollow" target="_blank">Create an Account</a>
+  </div>
+</section>
+
+<section class="container flex-row" id="login">
+  <div class="col-img">
+    <img src="uploads/images/login-tiranga.webp" alt="Tiranga Games Login" width="1560" height="3000" loading="lazy" decoding="async" style="max-width:100%;height:auto;display:block;">
+  </div>
+  <div class="col-text">
+    <h2>How to Log in to Tiranga Games</h2>
+    <ol>
+      <li>
+        <strong>Open the Login Page</strong><br>
+        Go to <a href="/game-login" title="Tiranga Games Login Guide">Login Guide</a> (official tips), or visit <a href="https://tiranga.uk.com/login">tiranga.uk.com/login</a> directly.
+      </li>
+      <li>
+        <strong>Enter Your Credentials</strong>
+        <ul>
+          <li><em>Mobile Number</em> (India format: <code>+91XXXXXXXXXX</code>, e.g. +91 9876543210)</li>
+          <li><em>Password</em> (case-sensitive)</li>
+        </ul>
+      </li>
+      <li>
+        <strong>Click “Login”</strong><br>
+        Press the <strong>Login</strong> button to enter your dashboard. Here you can start fresh rounds, see your ₹ payouts, and grab any bonuses waiting for you.
+      </li>
+      <li>
+        <strong>Forgot Your Password?</strong><br>
+        Click <em>Forgot Password?</em>, enter your registered mobile number or email, then follow the SMS/email link to reset.
+      </li>
+    </ol>
+    <a class="btn btn-register" href="/game-login">Login Guide</a>
+  </div>
+</section>
+
+<!-- Types of Games -->
+<section class="container" id="games-list">
+  <h2>Types of Games at Tiranga</h2>
+
+  <div class="games-grid">
+    <div class="game-card" id="lottery-game-wingo">
+      <img src="./uploads/images/lottery.webp" alt="Lottery Games" loading="lazy">
+      <h3>Lottery Game (WinGo)</h3>
+      <p>Pick a number or colour; if it matches the draw, you win the prize.</p>
+    </div>
+
+    <div class="game-card" id="slots-game">
+      <img src="./uploads/images/slot.webp" alt="Slot Games" loading="lazy">
+      <h3>Slot Machines</h3>
+      <p>Spin the reels and match symbols to grab your win.</p>
+    </div>
+
+    <div class="game-card" id="casino-games">
+      <img src="./uploads/images/casino.webp" alt="Casino Games" loading="lazy">
+      <h3>Casino Tables</h3>
+      <p>Play Poker, Blackjack, Roulette, Teen Patti, and more for real cash.</p>
+    </div>
+
+    <div class="game-card" id="fantasy-sports">
+      <img src="./uploads/images/sports.webp" alt="Sports Games" loading="lazy">
+      <h3>Fantasy Sports</h3>
+      <p>Draft teams, enter contests, and compete for cash prizes.</p>
+    </div>
+  </div>
+</section>
+
+<!-- How to Play -->
+<section class="container" id="how-to-play">
+  <h2>How to Play on Tiranga App</h2>
+  <p>Once installed, open the app, register, and fund your wallet (via UPI, bank transfer, or referral credits). Select your game, tap the “?” icon for rules, and start playing.</p>
+</section>
+
+<!-- Responsible Gaming -->
+<section class="container" id="responsible-gaming">
+  <h2>Play Responsibly at Tiranga</h2>
+
+  <h3 id="promise">Our Promise to Responsible Gaming</h3>
+  <ul>
+    <li><strong>Play for Fun:</strong> Set a budget and stick to it.</li>
+    <li><strong>Stay Within Budget:</strong> Don’t chase losses.</li>
+    <li><strong>Be Aware:</strong> Take breaks if gaming affects daily life.</li>
+    <li><strong>18+ Only:</strong> Strict age checks enforced.</li>
+    <li><strong>Help is Here:</strong> Reach out to support groups if needed.</li>
+  </ul>
+</section>
+
+<section class="container" id="deposit-money">
+  <h3>How to Add Money to Tiranga Club</h3>
+  <ol>
+    <li>Log in and tap the “Wallet” button.</li>
+    <li>Tap “Deposit” and enter an amount (min. ₹100).</li>
+    <li>Select UPI or bank transfer. If one fails, try another.</li>
+    <li>Confirm, and your balance updates instantly.</li>
+  </ol>
+</section>
+
+<section class="container" id="refer-earn">
+  <h3>Earn by Referring Friends to Tiranga Lottery</h3>
+  <ol>
+    <li>Log in, then tap “Promotion”.</li>
+    <li>Copy your referral link or code.</li>
+    <li>Share it with friends or on social media.</li>
+    <li>Earn ₹30 for each new funded signup.</li>
+    <li>Withdraw referral bonuses once you hit ₹110.</li>
+  </ol>
+</section>
+
+<!-- Support -->
+<section class="container" id="support">
+  <h2>Tiranga Games Support – Help Center</h2>
+  <p>Need help or bonus info? Message us on Telegram:</p>
+  <a class="btn btn-primary" href="https://t.me/TeacherARYAH" target="_blank" rel="nofollow">Telegram Support</a>
+</section>
+
+<!-- FAQ -->
+<section class="container" id="faq">
+  <h2>Frequently Asked Questions</h2>
+
+  <details>
+    <summary>Which games are available?</summary>
+    <p>Colour Prediction, Aviator, Daily Lottery, Slots &amp; Live Casino, Sports Betting, Rummy, and Fishing—all inside the Tiranga App.</p>
+  </details>
+
+  <details>
+    <summary>How do I register &amp; login?</summary>
+    <p>Register at <a href="https://tiranga.uk.com/register">tiranga.uk.com/register</a> and log in via <a href="/game-login">Tiranga Login</a>. Use “Forgot Password” for password resets.</p>
+  </details>
+
+  <details id="faq-legal">
+    <summary>Is Tiranga Games App Legal?</summary>
+    <p>Yes, Tiranga Games operates as a skill-based gaming platform. Always check your local laws and play responsibly.</p>
+  </details>
+
+  <dl class="faq-list">
+    <dt id="faq-min-withdrawal">What’s the Minimum Withdrawal on Tiranga App?</dt>
+    <dd>You need at least ₹110 to withdraw.</dd>
+
+    <dt id="faq-play-without-deposit">Can I Play Without a Deposit?</dt>
+    <dd>Yes—use referral credits to play free rounds.</dd>
+
+    <dt id="faq-trick-to-win">Is There a Trick to Winning?</dt>
+    <dd>No guaranteed tricks—play smart and learn game patterns to improve chances.</dd>
+
+    <dt id="faq-same-platform">Are Tiranga Game and Tiranga Club the Same?</dt>
+    <dd>Yes—they are different names for the same platform.</dd>
+  </dl>
+
+  <details>
+    <summary>How do I claim the daily bonus?</summary>
+    <p>In the app: Wallet → Bonus Code → Enter code from homepage → Submit.</p>
+  </details>
+
+  <details>
+    <summary>What payment methods are supported?</summary>
+    <p>UPI, bank transfer, and Paytm. Withdrawals take under 5 minutes with zero fees.</p>
+  </details>
+
+  <details>
+    <summary>Is Tiranga App safe?</summary>
+    <p>Yes—bank-grade SSL encryption, optional 2FA, and responsible gaming features keep you secure.</p>
+  </details>
+
+  <details>
+    <summary>How do I withdraw my winnings?</summary>
+    <p>Go to Wallet → Withdraw → Choose method → Confirm. Funds arrive in your account within minutes.</p>
+  </details>
+</section>
+
+<!-- Conclusion -->
+<section class="container" id="conclusion">
+  <h2>Conclusion</h2>
+  <p>Tiranga Games is the ultimate play-to-earn app with tons of games, instant cashouts, and real money prizes. Download, sign up, and start winning right away!</p>
+</section>
+
+<!-- Structured Data for Testimonials -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "Tiranga Game",
+  "url": "https://tiranga.uk.com",
+  "description": "India's top colour prediction and aviator gaming platform",
+  "review": [
+    {
+      "@type": "Review",
+      "reviewRating": {
+        "@type": "Rating",
+        "ratingValue": "5",
+        "bestRating": "5",
+        "worstRating": "1"
+      },
+      "author": {
+        "@type": "Person",
+        "name": "Akash R."
+      },
+      "reviewBody": "I started with just ₹300. After 3 weeks of daily gameplay and smart betting, I won ₹5,000 in a single session. The colour prediction system really rewards patience and pattern recognition!",
+      "datePublished": "2024-12-15"
+    },
+    {
+      "@type": "Review",
+      "reviewRating": {
+        "@type": "Rating",
+        "ratingValue": "5",
+        "bestRating": "5",
+        "worstRating": "1"
+      },
+      "author": {
+        "@type": "Person",
+        "name": "Neha M."
+      },
+      "reviewBody": "The app is really easy to use. Withdrawals go straight to my bank within 10 minutes. Tiranga Game is 100% real and paying!",
+      "datePublished": "2024-12-20"
+    },
+    {
+      "@type": "Review",
+      "reviewRating": {
+        "@type": "Rating",
+        "ratingValue": "5",
+        "bestRating": "5",
+        "worstRating": "1"
+      },
+      "author": {
+        "@type": "Person",
+        "name": "Ritesh Varma",
+        "jobTitle": "Gaming Analyst",
+        "worksFor": {
+          "@type": "Organization",
+          "name": "GamingFocus.in"
+        }
+      },
+      "reviewBody": "Winning in colour prediction isn't just luck—it's about recognizing streaks and setting strict stop-loss rules. Tiranga provides one of the fairest prediction mechanics I've tested.",
+      "datePublished": "2024-12-10"
+    }
+  ],
+  "aggregateRating": {
+    "@type": "AggregateRating",
+    "ratingValue": "5.0",
+    "reviewCount": "3",
+    "bestRating": "5",
+    "worstRating": "1"
+  }
+}
+</script>
+
+<!-- FAQ Rich Snippet Schema -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Which games are available?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Colour Prediction, Aviator, Daily Lottery, Slots & Live Casino, Sports Betting, Rummy, and Fishing—all inside the Tiranga App."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How do I register & login?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Register at tiranga.uk.com/register and log in at tiranga.uk.com/login. Use \"Forgot Password\" for Password resets."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is Tiranga Games App Legal?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes, Tiranga Games operates as a skill-based gaming platform. Always check your local laws and play responsibly."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What's the Minimum Withdrawal on Tiranga App?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "You need at least ₹110 to withdraw."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can I Play Without a Deposit?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes—use referral credits to play free rounds."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is There a Trick to Winning?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No guaranteed tricks—play smart and learn game patterns to improve chances."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Are Tiranga Game and Tiranga Club the Same?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes—they are different names for the same platform."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How do I claim the daily bonus?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "In the app: Wallet → Bonus Code → Enter code from homepage → Submit."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What payment methods are supported?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "UPI, bank transfer, and Paytm. Withdrawals take under 5 minutes with zero fees."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is Tiranga App safe?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes—bank-grade SSL encryption, optional 2FA, and responsible gaming features keep you secure."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How do I withdraw my winnings?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Go to Wallet → Withdraw → Choose method → Confirm. Funds arrive in your account within minutes."
+      }
+    }
+  ]
+}
+</script>
+
+<script>
+  document.getElementById('copyGift')?.addEventListener('click', () => {
+    const code = document.getElementById('giftCodeValue').textContent;
+    navigator.clipboard?.writeText(code) || (() => {
+      const tmp = document.createElement('input');
+      tmp.value = code;
+      document.body.appendChild(tmp);
+      tmp.select();
+      document.execCommand('copy');
+      document.body.removeChild(tmp);
+    })();
+    alert('Gift code copied!');
+  });
+</script>
+
+
+<script src="./js/site-nav.js" defer></script>
+
+<!-- Floating Telegram Icon -->
+<style>
+.floating-telegram {
+    position: fixed !important;
+    bottom: 20px !important;
+    right: 20px !important;
+    z-index: 99999 !important;
+    display: block !important;
+    transition: transform 0.3s ease;
+}
+.floating-telegram img {
+    width: 60px !important;
+    height: 60px !important;
+    display: block !important;
+    pointer-events: auto !important;
+}
+.floating-telegram:hover {
+    transform: scale(1.1);
+}
+@media (max-width: 768px) {
+    .floating-telegram {
+        bottom: 15px !important;
+        right: 15px !important;
+    }
+    .floating-telegram img {
+        width: 50px !important;
+        height: 50px !important;
+    }
+}
+</style>
+<a href="https://t.me/jollyofficialteacher01" target="_blank" rel="noopener noreferrer" class="floating-telegram" aria-label="Join our Telegram channel">
+    <img src="https://tiranga.uk.com/telegram-icon.webp" alt="Telegram" />
+</a>
+
+<footer>
+  <p>&copy; <span id="year"></span> Tiranga Game. All Rights Reserved to SANJI</p>
+</footer>
+<script>
+  document.getElementById('year').textContent = new Date().getFullYear();
+</script> 
 </body>
 </html>
+
